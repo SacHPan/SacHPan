@@ -26,8 +26,6 @@ src="https://img.shields.io/twitch/status/sachpan?logo=twitchsx&style=for-the-ba
 
 - 📫 How to reach me **pandeysachinbirendra@gmail.com**
 
-- ⚡ Fun fact **I play games mostly Valorant to remove Burnouts.**
-
 ## Connect with me:
 <p align="left">
 
